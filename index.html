@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Scanner — Support</title>
+  <meta name="description" content="Support and privacy information for Food Scanner: scan groceries, get a Health Score." />
+  <style>
+    :root {
+      --bg: #f7f4ec;
+      --card: #ffffff;
+      --ink: #1f2421;
+      --muted: #5e6b63;
+      --accent: #2f9e6f;
+      --line: #e4e0d4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { text-align: center; margin-bottom: 40px; }
+    .logo {
+      width: 76px; height: 76px; border-radius: 18px;
+      background: var(--accent); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 38px; margin-bottom: 16px;
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    .tagline { color: var(--muted); margin: 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin: 18px 0;
+    }
+    h2 { font-size: 18px; margin: 0 0 12px; }
+    h3 { font-size: 15px; margin: 18px 0 4px; }
+    a { color: var(--accent); }
+    .contact a { font-weight: 600; font-size: 17px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    .muted { color: var(--muted); font-size: 14px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; }
+    code { background: #efece3; padding: 1px 6px; border-radius: 5px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">🍎</div>
+      <h1>Food Scanner</h1>
+      <p class="tagline">Scan groceries, get a Health Score.</p>
+    </header>
+
+    <div class="card contact">
+      <h2>Contact &amp; Support</h2>
+      <p>Questions, bug reports, or feedback? We&rsquo;d love to hear from you.</p>
+      <p><a href="mailto:ammon@hubhive.com?subject=Food%20Scanner%20Support">ammon@hubhive.com</a></p>
+      <p class="muted">We aim to reply within a few business days.</p>
+    </div>
+
+    <div class="card">
+      <h2>About</h2>
+      <p>Food Scanner turns the barcode on any grocery item into a single, easy-to-read
+      <strong>Health Score</strong> &mdash; so you can tell at a glance how processed and
+      additive-laden a product really is. The score is a composite built from flagged
+      ingredients, the product&rsquo;s Nutri-Score, and its NOVA ultra-processing group.</p>
+      <p class="muted">Product data is provided by Open Food Facts and USDA FoodData Central.</p>
+    </div>
+
+    <div class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How is the Health Score calculated?</h3>
+      <p>It&rsquo;s a 0&ndash;100 composite computed on your device from flagged ingredients,
+      Nutri-Score, and NOVA processing group. Green (80&ndash;100), yellow (50&ndash;79),
+      and red (0&ndash;49) give you an at-a-glance read.</p>
+
+      <h3>What if a product isn&rsquo;t found by barcode?</h3>
+      <p>You can point the camera at the ingredient list to read it directly, take a photo
+      of the packaging to identify the product, or type the product name.</p>
+
+      <h3>Why does the app need the camera?</h3>
+      <p>The camera is used only to read barcodes and ingredient labels so the app can look
+      up and score a product. Nothing is recorded or uploaded beyond the lookup itself.</p>
+
+      <h3>Can I customize how ingredients are flagged?</h3>
+      <p>Yes. You can adjust ingredient severities and the flag list in the app&rsquo;s
+      database settings; your customizations are stored on your device and can be exported
+      and imported as a portable file.</p>
+    </div>
+
+    <div class="card" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>Food Scanner is built to keep your data on your device.</p>
+      <ul>
+        <li><strong>No account required.</strong> The app does not ask you to sign in or
+        create a profile.</li>
+        <li><strong>Camera.</strong> Camera frames are processed on-device to read barcodes
+        and ingredient text. Images are not stored or transmitted except, when you choose
+        visual lookup, to identify the product.</li>
+        <li><strong>Product lookups.</strong> To fetch product information, the app sends the
+        scanned barcode or product query to Open Food Facts and USDA FoodData Central. These
+        requests contain only the lookup term, not personal information.</li>
+        <li><strong>On-device storage.</strong> Your scan history and ingredient
+        customizations are stored locally on your device and are not uploaded to us.</li>
+        <li><strong>No tracking or advertising.</strong> The app contains no third-party
+        analytics or ad SDKs and does not track you across apps or websites.</li>
+      </ul>
+      <p class="muted">If you have questions about privacy, contact
+      <a href="mailto:ammon@hubhive.com?subject=Food%20Scanner%20Privacy">ammon@hubhive.com</a>.</p>
+    </div>
+
+    <footer>
+      &copy; 2026 Food Scanner. Product data from Open Food Facts &amp; USDA FoodData Central.
+    </footer>
+  </div>
+</body>
+</html>
